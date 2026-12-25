@@ -1,0 +1,3 @@
+# Skrip dan unit systemd harus berakhiran baris LF supaya jalan di Linux.
+* text=auto eol=lf
+rilis/pentungan binary

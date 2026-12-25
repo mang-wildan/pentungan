@@ -1,0 +1,19 @@
+[package]
+name = "pentungan"
+version = "0.3.0"
+edition = "2021"
+description = "Pencari malware, webshell, dan backdoor di file web, sistem Linux, dan isi database MySQL"
+publish = false
+
+[dependencies]
+flate2 = "1"
+notify = "9.0.1"
+rayon = "1"
+regex = "1"
+serde_json = "1.0.157"
+sha2 = "0.11.3"
+walkdir = "2"
+
+[profile.release]
+lto = "thin"
+strip = true

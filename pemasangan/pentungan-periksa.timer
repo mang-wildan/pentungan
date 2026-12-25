@@ -1,0 +1,9 @@
+[Unit]
+Description=Periksa pemantau pentungan tiap 10 menit
+
+[Timer]
+OnBootSec=10min
+OnUnitActiveSec=10min
+
+[Install]
+WantedBy=timers.target

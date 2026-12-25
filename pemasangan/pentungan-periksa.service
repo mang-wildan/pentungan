@@ -1,0 +1,9 @@
+[Unit]
+Description=Pentungan - kabarkan bila pemantau mati
+
+[Service]
+Type=oneshot
+# Kode keluar 1 berarti pemantau mati dan sudah dikabarkan.
+ExecStart=/usr/local/bin/pentungan periksa --tunggu 60
+SuccessExitStatus=1
+UMask=0077
